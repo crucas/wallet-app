@@ -1,0 +1,35 @@
+:root {
+    --color-primary: #0f36a1;
+    --color-primary-light: #d8e1ee;
+
+    --color-text-primary: #000;
+    --color-text-secondary: #333;
+    --color-text-tertiary: #666;
+    --color-text-disabled: #ccc;
+
+    --color-background-main: #d8e1ee;
+    --color-background-card: #ffffff;
+    --color-background-card-alt: #F9FAFB;
+    --color-background-disabled: #e0e0e0;
+    --color-background-hover: #cccccc2c;
+
+    --color-pending: #F59E0B;
+    --color-focus: #4d90fe;
+    --color-border: #eee;
+
+    --color-icon-slate: #1E293B;
+    --color-icon-gray: #374151;
+    --color-icon-purple: #3B0764;
+    --color-icon-green: #064E3B;
+    --color-icon-red: #7F1D1D;
+    --color-icon-blue: #1E3A8A;
+    --color-icon-indigo: #312E81;
+    --color-icon-violet: #4C1D95;
+    --color-icon-dark: #0F172A;
+
+    --color-react-app-background: #282c34;
+    --color-react-link: #61dafb;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+}

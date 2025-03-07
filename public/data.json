@@ -1,0 +1,100 @@
+{
+  "balance": {
+    "cardBalance": 892.45,
+    "cardLimit": 1500
+  },
+  "transactions": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "description": "Card Number Used",
+      "amount": 14.06,
+      "type": "Credit",
+      "status": "Pending",
+      "authorizedUser": "Diana",
+      "date": "2025-03-07 5:30"
+    },
+    {
+      "id": 2,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National",
+      "amount": 174.0,
+      "type": "Payment",
+      "status": "Approved",
+      "date": "2025-03-05 09:45"
+    },
+    {
+      "id": 3,
+      "name": "Apple",
+      "description": "Card Number Used",
+      "amount": 3.24,
+      "type": "Credit",
+      "status": "Approved",
+      "authorizedUser": "Diana",
+      "date": "2025-03-05 10:15"
+    },
+    {
+      "id": 4,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National",
+      "amount": 99.71,
+      "type": "Payment",
+      "status": "Approved",
+      "date": "2025-03-02 13:20"
+    },
+    {
+      "id": 5,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National",
+      "amount": 73.58,
+      "type": "Payment",
+      "status": "Approved",
+      "date": "2025-03-04 16:05"
+    },
+    {
+      "id": 6,
+      "name": "IKEA",
+      "description": "Round Rock, TX",
+      "amount": 21.61,
+      "type": "Credit",
+      "status": "Approved",
+      "date": "2025-02-22 11:30"
+    },
+    {
+      "id": 7,
+      "name": "Target",
+      "description": "Cedar Park, TX",
+      "amount": 73.58,
+      "type": "Credit",
+      "status": "Approved",
+      "date": "2025-02-21 09:10"
+    },
+    {
+      "id": 8,
+      "name": "Walmart",
+      "description": "Austin, TX",
+      "amount": 156.32,
+      "type": "Credit",
+      "status": "Approved",
+      "date": "2025-02-20 08:50"
+    },
+    {
+      "id": 9,
+      "name": "H-E-B",
+      "description": "Grocery Store",
+      "amount": 89.45,
+      "type": "Credit",
+      "status": "Approved",
+      "date": "2025-02-19 17:00"
+    },
+    {
+      "id": 10,
+      "name": "Chevron",
+      "description": "Gas Station",
+      "amount": 45.67,
+      "type": "Credit",
+      "status": "Approved",
+      "date": "2025-02-18 19:30"
+    }
+  ]
+}
